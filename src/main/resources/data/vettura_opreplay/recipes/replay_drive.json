@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:compass" },
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:iron_ingot" }
+  ],
+  "result": {
+    "item": "vettura_opreplay:replay_drive"
+  }
+}

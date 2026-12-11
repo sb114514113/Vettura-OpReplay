@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="vettura_opreplay"
+version="${mod_version}"
+displayName="Vettura 操作复刻"
+authors="antaurora"
+displayTest="IGNORE_ALL_VERSION"
+description='''
+录制时把每一刻的整车状态完整抄下来（位置、朝向、线速度、角速度、转向角、轮速、发动机与变速箱全套），
+回放时由服务端把这些状态逐刻盖回车上，驾驶位空着它也能自己把那段路再开一遍，其它座位可以坐人。
+玩法：坐进驾驶位按 F8 录 → 把车开回这段的节点附近 → 拿着「复刻驾驶」右键（或 F9 里点放）。
+F8 录制 / F9 片段列表 / F7 中止回放。客户端与服务端都要装：片段存在存档里，回放由服务端驱动物理。
+'''
+
+[[dependencies.vettura_opreplay]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.vettura_opreplay]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.vettura_opreplay]]
+    modId="vettura"
+    mandatory=true
+    versionRange="[1.2.8,)"
+    ordering="AFTER"
+    side="BOTH"

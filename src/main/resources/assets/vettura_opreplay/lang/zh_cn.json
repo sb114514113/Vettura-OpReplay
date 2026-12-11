@@ -1,0 +1,7 @@
+{
+  "key.categories.vettura_opreplay": "Vettura 操作复刻",
+  "key.vettura_opreplay.record": "开始 / 结束录制",
+  "key.vettura_opreplay.abort": "接管 / 中止回放",
+  "item.vettura_opreplay.replay_drive": "复刻驾驶",
+  "key.vettura_opreplay.list": "打开复刻界面"
+}
